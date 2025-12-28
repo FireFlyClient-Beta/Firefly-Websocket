@@ -1,0 +1,31 @@
+name = "shindo-websocket"
+main = "src/index.ts"
+compatibility_date = "2024-11-06"
+
+[[kv_namespaces]]
+binding = "APP_KV"
+id = "514e2e4009a84d3ab572c1ed9c0fe362"
+
+[[migrations]]
+tag = "v3-delete-presence-do"
+deleted_classes = ["PresenceCoordinator","PresenceCoordinatorV2"]
+
+[[d1_databases]]
+binding = "PRESENCE_DB"
+database_name = "shindo_presence"
+database_id = "ad5ea8a1-b15f-419b-ac9e-81b2b2cb1bbc"
+
+[vars]
+WS_PATH = "/websocket"
+WS_HEARTBEAT_INTERVAL = 30000
+OFFLINE_AFTER_MS = 120000
+RATE_LIMIT_WINDOW_MS = 15000
+RATE_LIMIT_MAX = 100
+VERIFY_INTERVAL_MINUTES = 5
+
+[observability]
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
+persist = true

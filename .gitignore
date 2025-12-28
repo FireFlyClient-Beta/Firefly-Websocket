@@ -1,0 +1,9 @@
+node_modules
+.vscode/
+.idea/
+.env
+.dev.vars
+dist/
+docs/
+
+.wrangler/
